@@ -1,0 +1,122 @@
+\documentclass{resume} % Use the custom resume.cls style
+
+\usepackage[left=0.4 in,top=0.4in,right=0.4 in,bottom=0.4in]{geometry} % Document margins
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Amit Kumar Chandrakar}
+\position{Senior Full Stack Engineer - PHP · JavaScript · AI-Assisted Delivery}
+\address{
+\href{https://maps.app.goo.gl/RffotaA27jd2WwXP6}{India} \\
+\href{tel:+918839826466}{+918839826466} \\ \href{mailto:amitchandrakar028@gmail.com}{amitchandrakar028@gmail.com}}
+\address{
+\href{https://amitchandrakar.com}{amitchandrakar.com} \\
+\href{https://linkedin.com/in/amitkchandrakar}{linkedin.com/in/amitkchandrakar} \\
+\href{https://gitlab.com/amit_chandrakar}{gitlab.com/amit\_chandrakar}}
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+% Summary
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Profile Summary}
+Senior Full Stack Engineer with 9 years delivering 30+ ERP, SaaS, CRM, and multi-vendor platforms, now shifting toward technical consulting: identifying root problems, aligning engineering decisions to business outcomes, and advising on architecture, cost, and delivery strategy.
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% Technical Skills
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Technical Skills}
+\begin{itemize}
+    \item \textbf{AI \& Automation:} AI-assisted development, workflow automation (n8n), POC development.
+    \item \textbf{Backend:} PHP (Laravel, CakePHP, CodeIgniter, Core PHP), Node.js, Express.js.
+    \item \textbf{Frontend:} React.js, jQuery, Ajax, Bootstrap, HTML, CSS.
+    \item \textbf{Database:} MySQL, MongoDB.
+    \item \textbf{API \& Architecture:} REST API, JWT, OOP, SDLC.
+    \item \textbf{Cloud Platforms:} AWS (EC2, EBS, S3, RDS, Route 53, CloudWatch, SQS, SNS, Lambda, API Gateway).
+    \item \textbf{DevOps:} Git, GitLab CI/CD, Docker, Linux, Apache.
+\end{itemize}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% Specialized Skills
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Specialized Skills}
+\begin{itemize}
+    \item \textbf{Cloud \& System Optimization:} AWS cost optimization, EC2/RDS right-sizing, RDS performance tuning, slow query analysis, queue-based log offloading, and monitoring/retention strategies.
+    \item \textbf{Payment Gateways:} One-to-one, multi-party, and subscription-based payments (PayTrace, Stripe, Razorpay, PayPal).
+    \item \textbf{Security, Monitoring \& Compliance:} Secure authentication flows (2FA, social login), abuse prevention (reCAPTCHA, custom CAPTCHA), privacy-aware data handling (GDPR-aligned), and production monitoring using Sentry and AWS CloudWatch.
+    \item \textbf{DevOps \& CI/CD:} Ubuntu EC2 provisioning, Apache, GitLab CE, CI/CD pipelines (PHPCS, Pint), release management, production deployments.
+\end{itemize}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% Experience
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Work Experience}
+\textbf{Software Engineer II} \hfill Mar 2022 -- Present\\
+\href{https://www.softway.com/}{Softway Solutions Pvt. Ltd.} \hfill \textit{Bangalore, India}
+\begin{itemize}
+    \item Sole engineer on a long-term US client engagement (Alonti), owning the full delivery cycle, including requirement gathering, client calls, demos, and email communication.
+    \item Led AWS infrastructure audit across EC2 and RDS, identified inefficiencies, and implemented right-sizing, query optimization, and queue-based log offloading, saving \$300--\$400/month.
+    \item Identified a manual reporting bottleneck caused by repetitive Excel workflows. Automated the process, recovering 400+ hours/month for strategic work.
+    \item Enhanced PayTrace with Level 3 authorization after identifying excess payment processing costs, cutting credit card fees by 30\%.
+    \item Assessed legacy support risk and led MySQL v5.6 to v8 migration, eliminating \$600/month in AWS legacy support costs.
+    \item Optimized queries and deployed read replica setup, reducing page load time by 23\%.
+    \item Evaluated AI tooling fit for a high-risk Laravel upgrade, then compressed a planned 2.5-month delivery into 15 days using AI-assisted development.
+    \item Mentored 2 team members, enabling a site revamp delivered 25\% faster with zero production bugs.
+    \item Authored project documentation, reducing onboarding time for new developers by 60\%.
+\end{itemize}
+
+\textbf{Senior Software Developer} \hfill Feb 2020 -- Mar 2022\\
+\href{https://www.froiden.com/}{Froiden Technologies Pvt. Ltd.} \hfill \textit{Jaipur, India}
+\begin{itemize}
+    \item Directed a 3-member development team, providing mentorship in code reviews and bug resolution.
+    \item Delivered 4 projects, including 2 CodeCanyon best-sellers, contributing 70\% to one built from scratch.
+    \item Handled post-sale client support for a global customer base, resolving issues via email and turning 1-star reviews into 5-star ratings, earning 35+ five-star CodeCanyon ratings overall.
+\end{itemize}
+
+\textbf{Software Developer (Earlier Roles)} \hfill Jul 2017 -- Feb 2020\\
+Multiple Organizations
+\begin{itemize}
+    \item Held full-stack LAMP developer roles across 4 companies, contributing to ERP and web-based project development.
+    \item Introduced CodeIgniter and template-based development, reducing the time backend developers spent on UI by 15\%.
+    \item Built the company's first Android reminder app (WebView), adopted by 150+ users, boosting efficiency by 15\%.
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% Projects
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Highlighted Projects}
+\begin{itemize}
+    \item \textbf{Alonti (Catering ERP, USA):} 4-year client engagement as sole engineer. Integrated HubSpot \& Acumatica APIs, engineered PayTrace enhancements cutting processing fees by 30\%, and optimized reports. Proactively challenged a surface-level redesign request by reframing the problem and proposing a broader solution, leading to the AI prototype below. \href{https://alonti.com/}{(alonti.com)}
+     \item \textbf{AI Site Prototype (Lovable AI):} Initiated without a client brief. Challenged an incoming redesign request, reframed it as a business problem, and independently built an AI-powered prototype reimagining the ordering experience. Reduced ordering steps from 8 to 4, improved page speed by 2.5\(\times\), cut server load by 40\%, and accelerated development efficiency by 4\(\times\). Presented and approved by the client.
+    \href{https://alonti-new-ui.lovable.app/}{(Front Website)}
+    \href{https://alonti-ai-dashboard.lovable.app/auth/login}{(Admin Panel)}
+    \item \textbf{Worksuite SaaS (HR \& Project Management):} Developed stock management, subscription payments, billing, finance, and orders modules for a SaaS platform that became a CodeCanyon best-seller. \href{https://codecanyon.net/item/worksuite-project-management-system/20052522}{(CodeCanyon)}
+    \item \textbf{Appointo Multi Vendor:} Built largely from scratch as the primary developer, contributing 70\% of the full codebase. Delivered core platform features including vendor management, bookings, invoices, reports, coupons, roles/permissions, and multi-language support. \href{https://codecanyon.net/item/appointo-multi-vendor-booking-management-system/30955237}{(CodeCanyon)}
+\end{itemize}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% Certifications & Achievements
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Certifications \& Achievements}
+\begin{itemize}
+    \item AWS Certified Cloud Practitioner. \href{https://cp.certmetrics.com/amazon/en/public/verify/credential/N62WX0D2TBRE1VKS}{(AWS Verification)}
+    \item Earned 9 spot raises at Softway for end-to-end project ownership, revenue impact, strong client trust, rapid adoption of new technologies (MERN), and proactive contributions, including AI learning and POC development.
+\end{itemize}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% Education
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Education}
+\textbf{Bachelor of Engineering in Computer Science} (70\%) \hfill Jul 2013 -- Apr 2017\\
+\href{https://csvtu.ac.in}{Chhattisgarh Swami Vivekanand Technical University} \hfill \textit{Bhilai, Chhattisgarh, India}
+\end{rSection}
+
+\end{document}
